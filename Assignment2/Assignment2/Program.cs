@@ -20,11 +20,24 @@ namespace Assignment2
             cat.MakeSound();
             Console.WriteLine("**********************************\n\n");
 
+
+
+            Console.WriteLine("============================");
+            Console.WriteLine("Abstract Classes and Methods");
+            Console.WriteLine("============================\n");
+
+            Circle circle = new Circle(5.0);
+            Rectangle rectangle = new Rectangle(4.0, 6.0);
+
+            Console.WriteLine($"Area of Circle: {circle.GetArea():F2}");
+            Console.WriteLine($"Area of Rectangle: {rectangle.GetArea():F2}");
+            Console.WriteLine("*****************************\n\n");
+
         }
 
-        // ------------------------------------
+        // ----------------------------------
         // Inheritance and Method Overriding
-        // -----------------------------------
+        // ----------------------------------
         public class Animal
         {
             public virtual void MakeSound()
@@ -49,6 +62,50 @@ namespace Assignment2
             }
         }
 
+
+        // -------------------------------
+        // Abstract Classes and Methods
+        // -------------------------------
+        public abstract class Shape
+        {
+            public abstract double GetArea();
+        }
+
+        public class Circle : Shape
+        {
+            public double Radius
+            {
+                get; set;
+
+            }
+
+            public Circle(double radius)
+            {
+                Radius = radius;
+            }
+
+            public override double GetArea()
+            {
+                return Math.PI * Radius * Radius;
+            }
+        }
+
+        public class Rectangle : Shape
+        {
+            public double Length { get; set; }
+            public double Width { get; set; }
+
+            public Rectangle(double length, double width)
+            {
+                Length = length;
+                Width = width;
+            }
+
+            public override double GetArea()
+            {
+                return Length * Width;
+            }
+        }
 
     }
 }
