@@ -10,7 +10,7 @@
   "DocumentGroupContainers": [
     {
       "Orientation": 0,
-      "VerticalTabListWidth": 256,
+      "VerticalTabListWidth": 100,
       "DocumentGroups": [
         {
           "DockedWidth": 200,
@@ -24,7 +24,7 @@
               "RelativeDocumentMoniker": "Assignment2\\Program.cs",
               "ToolTip": "C:\\Users\\ayuss\\Documents\\school\\SLIDES \u0026 BOOKS\\DCIT318 - PROGRAMMING II\\assignments\\dcit318-assignment2-11169605\\Assignment2\\Assignment2\\Program.cs",
               "RelativeToolTip": "Assignment2\\Program.cs",
-              "ViewState": "AgIAAF4AAAAAAAAAAAAmwG4AAAABAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAJQAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-08-08T03:42:34.639Z",
               "EditorCaption": ""

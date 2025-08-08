@@ -33,6 +33,17 @@ namespace Assignment2
             Console.WriteLine($"Area of Rectangle: {rectangle.GetArea():F2}");
             Console.WriteLine("*****************************\n\n");
 
+            Console.WriteLine("============================");
+            Console.WriteLine("======   Interfaces   ======");
+            Console.WriteLine("============================\n");
+
+            Car car = new Car();
+            Bicycle bicycle = new Bicycle();
+
+            car.Move();
+            bicycle.Move();
+            Console.WriteLine("*****************************\n\n");
+
         }
 
         // ----------------------------------
@@ -107,5 +118,31 @@ namespace Assignment2
             }
         }
 
+        // -------------------------------
+        // Interfaces
+        // -------------------------------
+        public interface IMovable
+        {
+            void Move();
+        }
+
+        public class Car : IMovable
+        {
+            public void Move()
+            {
+                Console.WriteLine("Car is moving");
+            }
+        }
+
+        public class Bicycle : IMovable
+        {
+            public void Move()
+            {
+                Console.WriteLine("Bicycle is moving");
+            }
+        }
     }
 }
+
+
+
